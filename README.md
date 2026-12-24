@@ -26,6 +26,11 @@
 
 </div>
 
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
+
 ---
 [![](https://visitcount.itsvg.in/api?id=luckyjunghare881&icon=0&color=0)](https://visitcount.itsvg.in)
 
