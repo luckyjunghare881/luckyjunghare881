@@ -1,3 +1,7 @@
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucky+Junghare;Data+Scientist+%7C+AI+Engineer;%2B+of+Experience;Building+Intelligent+Systems" alt="Typing SVG" />
+</h1>
+
 # 💫 About Me:
 🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about www.luckyjunghare.in<br>⚡ Fun fact
 
