@@ -1,28 +1,11 @@
+
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucky+Junghare;Data+Scientist+%7C+AI+Engineer;%2B+of+Experience;Building+Intelligent+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=F7C861&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucky+Junghare;Data+Scientist+%7C+AI+Engineer;Building+Intelligent+Systems" alt="Typing SVG" />
 </h1>
 
-import TextType from './TextType';
+<img align="right" alt="AI coding" width="380" src="https://cdn.pixabay.com/photo/2019/08/06/22/48/artificial-intelligence-4389372_1280.jpg"/>
 
-<TextType
-  text={["Text typing effect", "for your websites", "Happy coding!"]}
-  typingSpeed={75}
-  pauseDuration={1500}
-  deletingSpeed={50}
-  deleteMode="backspace"
-  typeEffect="none"
-  mistakes={0}
-  cursorStyle="underscore"
-  cursorGlide
-  showCursor
-  cursorColor="currentColor"
-  prefixColor="currentColor"
-  cursorBlinkDuration={0.5}
-  cursorCharacter="_"
-  prefix=""
-/>
-
-# 💫 About Me:
+# 💫 Hi 👋, I'm Lucky Junghare
 🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about www.luckyjunghare.in<br>⚡ Fun fact
 
 
@@ -36,19 +19,6 @@ import TextType from './TextType';
 ![](https://nirzak-streak-stats.vercel.app/?user=luckyjunghare881&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=luckyjunghare881&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-# 📊 GitHub Stats:
-
-<div align="center">
-
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alamimran613&theme=radical">
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alamimran613&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alamimran613&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alamimran613&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=alamimran613&theme=radical&utcOffset=8">
-<img height="169em" src="https://github-readme-stats.vercel.app/api?username=alamimran613&theme=radical&hide_border=false&include_all_commits=false&count_private=false">
-<img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=alamimran613&theme=radical">
-
-</div>
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
@@ -59,7 +29,20 @@ import TextType from './TextType';
 [![](https://visitcount.itsvg.in/api?id=luckyjunghare881&icon=0&color=0)](https://visitcount.itsvg.in)
 
   ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Lucky Junghare) 
+  ![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Lucky Junghare) 
+
+
+
+
+ ========================================================================================================================================================================================
+<p align="center">
+  <i>"Data is the raw ingredient, AI is the recipe, and AI Agents are the chef."</i><br/>
+  <b>— Lucky Junghare</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>
 
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
