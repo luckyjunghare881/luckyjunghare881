@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=F7C861&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucky+Junghare;Data+Scientist+%7C+Data+Engineer;Building+Intelligent+Systems" alt="Typing SVG" />
 </h1>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Coding GIF" />
+<!-- <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Coding GIF" /> -->
   
 <p align="center">
   
