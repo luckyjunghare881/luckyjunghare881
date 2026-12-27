@@ -3,26 +3,18 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=F7C861&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucky+Junghare;Data+Scientist+%7C+Data+Engineer;Building+Intelligent+Systems" alt="Typing SVG" />
 </h1>
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="100%" alt="Left GIF" />
-    </td>
-    <td align="center" width="25%">
-      <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="100%" alt="Left GIF" />
-    </td>
-    <td align="center" width="25%">
-      <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="100%" alt="Middle GIF" />
-    </td>
-    <td align="center" width="25%">
-      <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="100%" alt="Right GIF" />
-    </td>
-  </tr>
-</table>  remove that box border
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" />
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" />
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" />
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" />
+</p>
 
+<img align="right" alt="AI coding" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
 # 💫 Hi 👋, I'm Lucky Junghare
 🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about www.luckyjunghare.in<br>⚡ Fun fact
+
 
 
 ## 🌐 Socials:
