@@ -30,6 +30,11 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=luckyjunghare881&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=luckyjunghare881&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luckyjunghare881&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
+</p>
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
@@ -45,7 +50,7 @@
 
 
 
- ========================================================================================================================================================================================
+ ===================================================================================================================================================================================
 <p align="center">
   <i>"Data is the raw ingredient, AI is the recipe, and AI Agents are the chef."</i><br/>
   <b>— Lucky Junghare</b>
