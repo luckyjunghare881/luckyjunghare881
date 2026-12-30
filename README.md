@@ -6,16 +6,20 @@
 <!-- <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Coding GIF" /> -->
 <h3 align="center"> Fresher Data Analyst, Data Scientist & Aspiring AI Engineer | Madhya Pradesh, India</h3>
 
+<!-- Badges Row -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=luckyjunghare881&label=Profile%20views&color=0e75b6&style=flat" alt="luckyjunghare881" />
-  <img src="https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20DS)-brightgreen?style=flat" />
-  <img src="https://img.shields.io/badge/Focus-Data%20Science%20%26%20AI-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat" />
-  
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="22%" />
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="22%" />
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="22%" />
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="22%" />
+  <img src="https://komarev.com/ghpvc/?username=luckyjunghare881&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20DS)-brightgreen?style=flat" alt="B.Tech CSE (AI & DS)" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Science%20%26%20AI-blue?style=flat" alt="Focus: Data Science & AI" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat" alt="Status: Open to Work" />
+</p>
+
+<!-- GIFs Row -->
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" alt="Animated divider" />
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" alt="Animated divider" />
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" alt="Animated divider" />
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="24%" alt="Animated divider" />
 </p>
 
 <img align="right" alt="AI coding" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
