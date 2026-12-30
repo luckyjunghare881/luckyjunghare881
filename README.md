@@ -1,11 +1,16 @@
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=F7C861&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucky+Junghare;Data+Scientist+%7C+Data+Engineer;Building+Intelligent+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=F7C861&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucky+Junghare;Data+Analyst+%7C+Data+Scientist;Aspiring+AI+%26+ML+Engineer;Turning+Data+into+Insights" alt="Typing SVG" />
 </h1>
 
 <!-- <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Coding GIF" /> -->
-  
+<h3 align="center"> Fresher Data Analyst, Data Scientist & Aspiring AI Engineer | Madhya Pradesh, India</h3>
+
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=luckyjunghare881&label=Profile%20views&color=0e75b6&style=flat" alt="luckyjunghare881" />
+  <img src="https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20DS)-brightgreen?style=flat" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Science%20%26%20AI-blue?style=flat" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat" />
   
   <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="22%" />
   <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="22%" />
@@ -15,8 +20,19 @@
 
 <img align="right" alt="AI coding" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
-# 💫 Hi 👋, I'm Lucky Junghare
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about www.luckyjunghare.in<br>⚡ Fun fact
+
+## 👨‍💻 About Me
+- 🎓 **B.Tech CSE (AI & Data Science)** student at **LNCT, Bhopal** (2022–2026 | CGPA: **8.19/10**)
+- 📊 Strong foundation in **Python, SQL, Statistical Modeling, Data Pipelines & Predictive Analytics**
+- 🤖 Hands-on with **Machine Learning** (XGBoost, Decision Trees), **Computer Vision** (YOLOv8, OpenCV), **Generative AI Foundations** & **AI Agents** (Salesforce Agentforce Specialist)
+- 🔍 Experienced in building **real-time KPI dashboards**, **ETL workflows**, **anomaly/fraud detection logic**, and **AI-powered recommendation systems**
+- ⚙️ Skilled in backend & cloud-native deployment using **Spring Boot, PostgreSQL, Docker/Podman, Kubernetes & GitHub Actions CI/CD**
+- 🏆 Solved **100+ analytical & DSA problems** on LeetCode, CodingBat, and Coddy.tech (Python & Java)
+- 🤝 **Student Coordinator**, Training & Placement Department — leading cross-functional collaboration
+- 📫 Reach me at: **luckyjunghare092@gmail.com**
+- 💬 Find Me: www.luckyjunghare.in
+- 📍 Based in **Chhindwara, Madhya Pradesh, India**
+
 
 
 
@@ -50,7 +66,7 @@
 
 
 
- ===================================================================================================================================================================================
+ ================================================================================================================================================================================
 <p align="center">
   <i>"Data is the raw ingredient, AI is the recipe, and AI Agents are the chef."</i><br/>
   <b>— Lucky Junghare</b>
