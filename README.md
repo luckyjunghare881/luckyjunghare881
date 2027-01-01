@@ -7,7 +7,7 @@
 <h3 align="center"> Fresher Data Analyst, Data Scientist & Aspiring AI Engineer | Madhya Pradesh, India</h3>
 
 <!-- Badges Row -->
-<p align="center">
+<p align="center"> 
   <img src="https://komarev.com/ghpvc/?username=luckyjunghare881&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20DS)-brightgreen?style=flat" alt="B.Tech CSE (AI & DS)" />
   <img src="https://img.shields.io/badge/Focus-Data%20Science%20%26%20AI-blue?style=flat" alt="Focus: Data Science & AI" />
